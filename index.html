@@ -7,20 +7,19 @@
   <meta name="description" content="Join us in celebrating the wedding of Manthan & Kunjan on 28 January 2027 in Mehsana, Gujarat." />
 
   <!-- Open Graph / WhatsApp Link Preview -->
-  <meta property="og:title" content="Manthan Weds Kunjan | Royal Wedding Invitation" />
-  <meta property="og:description" content="Thursday, 28 January 2027 | Mehsana, Gujarat" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Manthan & Kunjan Wedding Invitation" />
   <meta property="og:url" content="https://manthan-swart-gamma.vercel.app/" />
+  <meta property="og:title" content="Manthan & Kunjan Wedding Invitation" />
+  <meta property="og:description" content="We joyfully invite you to celebrate the wedding of Manthan & Kunjan. Tap to view details." />
   <meta property="og:image" content="https://manthan-swart-gamma.vercel.app/preview.jpg" />
   <meta property="og:image:secure_url" content="https://manthan-swart-gamma.vercel.app/preview.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:type" content="website" />
 
   <!-- Twitter / Large Card Preview -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Manthan Weds Kunjan | Royal Wedding Invitation" />
-  <meta name="twitter:description" content="Thursday, 28 January 2027 | Mehsana, Gujarat" />
+  <meta name="twitter:title" content="Manthan & Kunjan Wedding Invitation" />
+  <meta name="twitter:description" content="We joyfully invite you to celebrate the wedding of Manthan & Kunjan. Tap to view details." />
   <meta name="twitter:image" content="https://manthan-swart-gamma.vercel.app/preview.jpg" />
 
   <!-- Google Fonts -->
@@ -98,6 +97,7 @@
       width: 50%;
       height: 100%;
       background-color: #361628;
+      /* Ornate Golden Jali (Lattice) Pattern Overlay */
       background-image:
         url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='0.26' stroke-width='1.1'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z'/%3E%3Cpath d='M30 10 L50 30 L30 50 L10 30 Z'/%3E%3Ccircle cx='30' cy='30' r='6'/%3E%3Ccircle cx='0' cy='0' r='5'/%3E%3Ccircle cx='60' cy='0' r='5'/%3E%3Ccircle cx='0' cy='60' r='5'/%3E%3Ccircle cx='60' cy='60' r='5'/%3E%3C/g%3E%3C/svg%3E"),
         radial-gradient(circle at 50% 45%, rgba(120, 50, 82, 0.72) 0%, rgba(38, 15, 28, 0.96) 75%),
@@ -110,6 +110,7 @@
       overflow: hidden;
     }
 
+    /* Open-book hinge edges: left swings open from left edge, right from right edge */
     .door-left {
       transform-origin: left center;
       border-right: 2px solid var(--gold);
@@ -122,6 +123,7 @@
       box-shadow: inset 18px 0 38px rgba(0, 0, 0, 0.5), inset 0 0 70px rgba(0, 0, 0, 0.6);
     }
 
+    /* Inner book spine shadow */
     .door-left::before,
     .door-right::before {
       content: '';
@@ -156,6 +158,7 @@
       pointer-events: none;
     }
 
+    /* Open-book 3D swing animation */
     #door-overlay.open .door-left {
       transform: rotateY(-108deg);
     }
@@ -164,6 +167,7 @@
       transform: rotateY(108deg);
     }
 
+    /* Center Gold Emblem Plate */
     .door-center-wrap {
       position: absolute;
       top: 50%;
@@ -230,6 +234,7 @@
       color: #4d1b31;
     }
 
+    /* Compact Click Button */
     .open-invite-btn {
       display: inline-block;
       padding: 8px 22px;
@@ -252,6 +257,9 @@
       50% { transform: scale(1.05); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.55), 0 0 22px rgba(246, 231, 178, 0.7); }
     }
 
+    /* ===============================
+       FALLING ROSE PETALS
+       =============================== */
     #petals-container {
       position: fixed;
       top: 0;
@@ -281,6 +289,7 @@
       100% { transform: translate3d(var(--drift, 80px), 112vh, 0) rotate(380deg); opacity: 0; }
     }
 
+    /* Floating Music Button */
     #music-toggle {
       position: fixed;
       right: 18px;
@@ -299,6 +308,7 @@
       box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
     }
 
+    /* Decorative Border Frame */
     .page-frame {
       position: fixed;
       top: 10px;
@@ -375,6 +385,7 @@
 
     .divider span { color: var(--gold); font-size: 0.9rem; }
 
+    /* Hero Section */
     .hero {
       min-height: 100vh;
       display: flex;
@@ -466,6 +477,7 @@
       position: relative; z-index: 2;
     }
 
+    /* Countdown */
     .countdown-grid {
       display: grid; grid-template-columns: repeat(4, 1fr);
       gap: 16px; max-width: 680px; margin: 0 auto;
@@ -489,6 +501,7 @@
       text-transform: uppercase; color: var(--rose-soft); margin-top: 8px;
     }
 
+    /* Couple Card */
     .couple-card {
       background: var(--card-bg);
       border: 1px solid rgba(212, 175, 55, 0.42);
@@ -520,6 +533,7 @@
       font-size: 2.8rem; color: var(--rose-soft);
     }
 
+    /* Events */
     .events-grid {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 22px;
@@ -540,4 +554,423 @@
 
     .event-badge {
       display: inline-block; font-family: 'Cinzel', Georgia, serif;
-      font-size: 0.72rem; letter-spacing: 2px; text-
+      font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase;
+      color: #210d18; background: linear-gradient(135deg, #f6e7b2 0%, #d4af37 100%);
+      padding: 4px 15px; border-radius: 50px; margin-bottom: 12px; font-weight: 700;
+    }
+
+    .event-name {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 1.45rem; color: var(--gold-light);
+      letter-spacing: 1.5px; margin-bottom: 8px;
+    }
+
+    .event-date { font-size: 0.95rem; font-weight: 600; color: var(--cream); margin-bottom: 4px; }
+    .event-time { font-size: 0.94rem; color: var(--rose-soft); margin-bottom: 14px; font-weight: 500; }
+
+    .sub-timings {
+      display: flex; justify-content: center; flex-wrap: wrap;
+      gap: 18px; margin: 16px 0;
+    }
+
+    .sub-time-pill {
+      border: 1px solid rgba(212, 175, 55, 0.48);
+      background: rgba(25, 10, 19, 0.68);
+      border-radius: 12px; padding: 12px 22px; min-width: 210px;
+    }
+
+    .sub-time-pill strong { display: block; font-family: 'Cinzel', Georgia, serif; color: var(--gold-light); font-size: 1rem; margin-bottom: 3px; }
+    .sub-time-pill span { display: block; font-size: 0.92rem; color: var(--cream); }
+    .sub-time-pill small { color: var(--rose-soft); font-size: 0.8rem; }
+
+    .event-venue-label {
+      font-family: 'Cinzel', Georgia, serif; font-size: 0.75rem;
+      letter-spacing: 2px; color: var(--gold); text-transform: uppercase; margin-top: 10px;
+    }
+
+    .event-venue { font-size: 0.9rem; color: var(--text-muted); margin-top: 4px; }
+
+    .event-quote {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic; color: var(--gold-light);
+      max-width: 680px; margin: 0 auto 14px; font-size: 1.2rem;
+    }
+
+    .map-link {
+      display: inline-block; margin-top: 16px; padding: 8px 22px;
+      border: 1px solid var(--gold); color: var(--gold-light);
+      text-decoration: none; font-size: 0.78rem; letter-spacing: 1.5px;
+      text-transform: uppercase; border-radius: 50px;
+    }
+
+    .map-link:hover { background: var(--gold); color: #210d18; }
+
+    /* Footer */
+    .footer-card {
+      background: var(--card-bg);
+      border: 1px solid rgba(212, 175, 55, 0.42);
+      border-radius: 22px; padding: 40px 24px; text-align: center;
+    }
+
+    .firm-name {
+      font-family: 'Cinzel', Georgia, serif; font-size: 1.25rem;
+      color: var(--rose-soft); letter-spacing: 2px; margin-top: 8px;
+    }
+
+    .phone-list {
+      display: flex; justify-content: center; flex-wrap: wrap;
+      gap: 12px; margin-top: 22px;
+    }
+
+    .phone-pill {
+      display: inline-block; padding: 10px 18px;
+      border: 1px solid rgba(212, 175, 55, 0.55); border-radius: 50px;
+      color: var(--cream); text-decoration: none; font-size: 0.9rem;
+    }
+
+    .phone-pill:hover { background: var(--gold); color: #210d18; }
+    .address-footer { margin-top: 20px; font-size: 0.9rem; color: var(--text-muted); }
+
+    .copyright {
+      text-align: center; margin-top: 28px; font-size: 0.8rem;
+      color: rgba(231, 194, 207, 0.75); letter-spacing: 1px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-arch { padding: 44px 18px; }
+      .family-grid { grid-template-columns: 1fr; gap: 12px; }
+      .countdown-grid { grid-template-columns: repeat(2, 1fr); }
+      .page-frame { top: 6px; right: 6px; bottom: 6px; left: 6px; }
+      section { padding: 54px 0; }
+      #music-toggle { right: 12px; bottom: 12px; }
+    }
+  </style>
+</head>
+<body class="gate-locked">
+
+  <!-- Background Song -->
+  <audio id="bg-music" src="song.mp3" loop preload="auto"></audio>
+
+  <!-- Music Toggle Button -->
+  <button id="music-toggle" type="button" onclick="toggleMusic()">Play Music</button>
+
+  <!-- Falling Rose Petals Layer -->
+  <div id="petals-container"></div>
+
+  <!-- OPEN-BOOK ROYAL COVER WITH JALI DESIGN -->
+  <div id="door-overlay">
+    <div class="door-panel door-left"></div>
+    <div class="door-panel door-right"></div>
+    <div class="door-center-wrap">
+      <div class="emblem-crest"></div>
+      <div class="emblem-plate">
+        <div class="emblem-title">MANTHAN <span>weds</span> KUNJAN</div>
+      </div>
+      <div class="emblem-crest-bottom"></div>
+      <button class="open-invite-btn" type="button" onclick="openInvitation()">Open</button>
+    </div>
+  </div>
+
+  <div class="page-frame"></div>
+
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <div class="hero-arch">
+      <div class="monogram">M &amp; K</div>
+      <p class="shubh-label">Shubh Vivah</p>
+
+      <h1 class="couple-names">
+        MANTHAN
+        <span class="weds-tag">weds</span>
+        KUNJAN
+      </h1>
+
+      <div class="hero-date">Thursday, 28 January 2027</div>
+      <div class="hero-location">Mehsana, Gujarat</div>
+
+      <br />
+      <a href="#events" class="btn-gold">Explore Celebrations</a>
+    </div>
+  </header>
+
+  <!-- COUNTDOWN SECTION -->
+  <section id="countdown">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Save The Date</div>
+        <h2 class="section-title">Counting Down to Forever</h2>
+        <div class="divider"><span>&#10022;</span></div>
+      </div>
+
+      <div class="countdown-grid">
+        <div class="time-box">
+          <div class="num" id="days">00</div>
+          <div class="label">Days</div>
+        </div>
+        <div class="time-box">
+          <div class="num" id="hours">00</div>
+          <div class="label">Hours</div>
+        </div>
+        <div class="time-box">
+          <div class="num" id="minutes">00</div>
+          <div class="label">Minutes</div>
+        </div>
+        <div class="time-box">
+          <div class="num" id="seconds">00</div>
+          <div class="label">Seconds</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUPLE SECTION -->
+  <section id="couple">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">With Divine Blessings</div>
+        <h2 class="section-title">The Couple</h2>
+        <div class="divider"><span>&#10022;</span></div>
+      </div>
+
+      <div class="couple-card">
+        <p class="invite-lead">
+          We solicit your gracious presence with family on the auspicious occasion of the marriage of our son.
+        </p>
+
+        <div class="family-grid">
+          <div>
+            <div class="person-name">Manthan</div>
+            <div class="parent-line">S/o. Smt. Sheetal &amp; Shri Mukeshkumar Motilal Gosai</div>
+          </div>
+
+          <div class="and-symbol">&amp;</div>
+
+          <div>
+            <div class="person-name">Kunjan</div>
+            <div class="parent-line">D/o. Smt. Dakshaben &amp; Shri Jayantkumar Amrutlal Brahmbhatt</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS SECTION -->
+  <section id="events">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Wedding Itinerary</div>
+        <h2 class="section-title">Ceremonies &amp; Celebrations</h2>
+        <div class="divider"><span>&#10022;</span></div>
+      </div>
+
+      <div class="events-grid">
+
+        <div class="event-card">
+          <div class="event-badge">Day 1</div>
+          <h3 class="event-name">Ganesh Sthapana</h3>
+          <div class="event-date">Wednesday, 27 January 2027</div>
+          <div class="event-time">8:30 AM to 10:00 AM</div>
+          <div class="event-venue-label">Venue</div>
+          <p class="event-venue">
+            9, Motisagar Society, Nr. Ramosana Circle,<br />
+            Visnagar Link Road, Mehsana - 384002
+          </p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=9+Motisagar+Society+Ramosana+Circle+Visnagar+Link+Road+Mehsana+384002">Open Map</a>
+        </div>
+
+        <div class="event-card">
+          <div class="event-badge">Day 1</div>
+          <h3 class="event-name">Haldi Ceremony</h3>
+          <div class="event-date">Wednesday, 27 January 2027</div>
+          <div class="event-time">4:30 PM Onwards</div>
+          <div class="event-venue-label">Venue</div>
+          <p class="event-venue">
+            <strong>Hotel Malguddi</strong><br />
+            Madhav Radhe Corporate Park, Fatehpura Bypass Road,<br />
+            Mehsana-Unjha Highway, Mehsana - 384002
+          </p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Malguddi+Mehsana">Open Map</a>
+        </div>
+
+        <div class="event-card">
+          <div class="event-badge">Day 1</div>
+          <h3 class="event-name">Rhythm &amp; Revelry</h3>
+          <div class="event-date">Wednesday, 27 January 2027</div>
+          <div class="event-time">7:00 PM Onwards</div>
+          <div class="event-venue-label">Venue</div>
+          <p class="event-venue">
+            <strong>Hotel Malguddi</strong><br />
+            Madhav Radhe Corporate Park, Fatehpura Bypass Road,<br />
+            Mehsana-Unjha Highway, Mehsana - 384002
+          </p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Malguddi+Mehsana">Open Map</a>
+        </div>
+
+        <div class="event-card featured">
+          <div class="event-badge">Main Event</div>
+          <h3 class="event-name">The Royal Wedding</h3>
+          <div class="event-date">Thursday, 28 January 2027</div>
+
+          <div class="sub-timings">
+            <div class="sub-time-pill">
+              <strong>Barat Prasthan</strong>
+              <span>2:15 PM</span>
+              <small>From Hotel Malguddi</small>
+            </div>
+            <div class="sub-time-pill">
+              <strong>Hast Milap</strong>
+              <span>6:15 PM</span>
+              <small>At Hotel Grand Tulsi</small>
+            </div>
+          </div>
+
+          <div class="event-venue-label">Venue</div>
+          <p class="event-venue">
+            <strong>Hotel Grand Tulsi</strong><br />
+            Near Fatehpura Bypass Circle, Mehsana-Unjha Highway Road,<br />
+            Mehsana, Gujarat - 384205
+          </p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Grand+Tulsi+Mehsana">Open Map</a>
+        </div>
+
+        <div class="event-card featured">
+          <div class="event-badge">Grand Finale</div>
+          <h3 class="event-name">Reception</h3>
+          <p class="event-quote">
+            "Our family joyfully invites you to celebrate the beginning of our new life together, your presence and blessings will make this soirée truly memorable"
+          </p>
+          <div class="event-date">Saturday, 30 January 2027</div>
+          <div class="event-time">7:00 PM Onwards</div>
+          <div class="event-venue-label">Venue</div>
+          <p class="event-venue">
+            <strong>Eleven Greens Resort</strong><br />
+            Near Fatehpura Circle, Beside The HP Petrol Pump,<br />
+            Mehsana, Gujarat - 384001
+          </p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Eleven+Greens+Resort+Mehsana">Open Map</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER SECTION -->
+  <section id="contact">
+    <div class="container">
+      <div class="footer-card">
+        <div class="section-subtitle">Awaiting Your Presence</div>
+        <h2 class="section-title" style="margin-bottom: 8px;">Gosai Family</h2>
+        <div class="firm-name">Firm: Super Surgical</div>
+
+        <p style="margin-top: 20px; font-size: 0.94rem; color: var(--gold-light);">
+          Smt. Sheetal &amp; Shri Mukeshkumar Motilal Gosai
+        </p>
+
+        <div class="address-footer">
+          9, Motisagar Society, Nr. Ramosana Circle,<br />
+          Visnagar Link Road, Mehsana - 384002
+        </div>
+
+        <div class="phone-list">
+          <a class="phone-pill" href="tel:+919055578555">&#128222; 90555 78555</a>
+          <a class="phone-pill" href="tel:+919825029799">&#128222; 98250 29799</a>
+          <a class="phone-pill" href="tel:+917984811268">&#128222; 79848 11268</a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        With Love &amp; Warmth &bull; Manthan &amp; Kunjan &bull; January 2027
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Open Book from Center & Auto-Start Song
+    function openInvitation() {
+      var overlay = document.getElementById("door-overlay");
+      if (overlay) {
+        overlay.classList.add("open");
+      }
+      document.body.classList.remove("gate-locked");
+
+      var audio = document.getElementById("bg-music");
+      var btn = document.getElementById("music-toggle");
+      if (audio) {
+        audio.currentTime = 0;
+        var playPromise = audio.play();
+        if (playPromise !== undefined) {
+          playPromise.then(function () {
+            if (btn) btn.textContent = "Pause Music";
+          }).catch(function () {
+            if (btn) btn.textContent = "Play Music";
+          });
+        }
+      }
+    }
+
+    // Music Toggle Control
+    function toggleMusic() {
+      var audio = document.getElementById("bg-music");
+      var btn = document.getElementById("music-toggle");
+      if (!audio || !btn) return;
+      if (audio.paused) {
+        audio.play().then(function () {
+          btn.textContent = "Pause Music";
+        }).catch(function () {});
+      } else {
+        audio.pause();
+        btn.textContent = "Play Music";
+      }
+    }
+
+    // Generate Slow Falling Rose Petals
+    (function createPetals() {
+      var container = document.getElementById("petals-container");
+      if (!container) return;
+      var petalCount = 24;
+      for (var i = 0; i < petalCount; i++) {
+        var petal = document.createElement("div");
+        petal.className = "petal";
+        petal.style.left = (Math.random() * 100) + "%";
+        var size = 12 + Math.random() * 10;
+        petal.style.width = size + "px";
+        petal.style.height = (size * 1.25) + "px";
+        petal.style.animationDuration = (9 + Math.random() * 8) + "s";
+        petal.style.animationDelay = (-Math.random() * 15) + "s";
+        var drift = (Math.random() * 120 - 60) + "px";
+        petal.style.setProperty("--drift", drift);
+        container.appendChild(petal);
+      }
+    })();
+
+    // Countdown Timer to 28 January 2027, 6:15 PM IST
+    (function () {
+      var targetDate = new Date("2027-01-28T18:15:00+05:30").getTime();
+      function updateCountdown() {
+        var now = new Date().getTime();
+        var distance = targetDate - now;
+        var dEl = document.getElementById("days");
+        var hEl = document.getElementById("hours");
+        var mEl = document.getElementById("minutes");
+        var sEl = document.getElementById("seconds");
+        if (!dEl || !hEl || !mEl || !sEl) return;
+
+        if (distance <= 0) {
+          dEl.textContent = hEl.textContent = mEl.textContent = sEl.textContent = "00";
+          return;
+        }
+        var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+        dEl.textContent = String(days).padStart(2, "0");
+        hEl.textContent = String(hours).padStart(2, "0");
+        mEl.textContent = String(minutes).padStart(2, "0");
+        sEl.textContent = String(seconds).padStart(2, "0");
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    })();
+  </script>
+</body>
+</html>
