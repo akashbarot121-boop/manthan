@@ -1,320 +1,71 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Manthan &amp; Kunjan | Wedding Invitation</title>
-  <meta name="description" content="You're invited to the wedding of Manthan & Kunjan — Two hearts, one journey, and a celebration of love." />
-  <!-- WhatsApp / Social Media Link Preview -->
-  <meta property="og:title" content="Manthan & Kunjan Wedding Invitation">
-  <meta property="og:description" content="We joyfully invite you to celebrate the wedding of Manthan & Kunjan. Tap to view the invitation!">
-  <meta property="og:image" content="https://indexhtml-one-omega-79.vercel.app/preview.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:url" content="https://indexhtml-one-omega-79.vercel.app/">
-  <meta property="og:type" content="website">
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Manthan Weds Kunjan | Royal Wedding Invitation</title>
+  <meta name="description" content="Join us in celebrating the wedding of Manthan & Kunjan on 28 January 2027 in Mehsana, Gujarat." />
 
-  <!-- Google Fonts: Great Vibes (Script), Cinzel (Uppercase Serif), Cormorant Garamond & Lato -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            sand: {
-              50: '#fdfaf3',
-              100: '#faf3e6',
-              200: '#f2e4cc',
-              300: '#e7d3b0',
-              400: '#d8bc8e',
-            },
-            bronze: {
-              400: '#c7a56e',
-              500: '#b8925a',
-              600: '#8c6a38',
-              700: '#6b4e27',
-              800: '#4e371a',
-            },
-            skyPastel: {
-              top: '#b8cfe5',
-              mid: '#e6dfd7',
-              peach: '#f8dfc2',
-            },
-            pond: {
-              deep: '#1f3a3a',
-              mid: '#2d4f4f',
-              light: '#3d6b68',
-              shimmer: '#6e9c96',
-            }
-          },
-          fontFamily: {
-            script: ['"Great Vibes"', 'cursive'],
-            display: ['"Cinzel"', 'serif'],
-            serif: ['"Cormorant Garamond"', 'serif'],
-            sans: ['"Lato"', 'sans-serif'],
-          }
-        }
-      }
-    };
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --sand-bg: #faf3e6;
-      --sand-card: #f2e4cc;
-      --bronze-gold: #b8925a;
-      --bronze-deep: #6b4e27;
-      --pond-deep: #2d4f4f;
+      --bg-plum: #2e1523;
+      --bg-plum-light: #472136;
+      --bg-dark: #1d0c16;
+      --gold: #d4af37;
+      --gold-light: #f3e5ab;
+      --gold-dark: #aa821e;
+      --cream: #faf4e8;
+      --text-muted: #d9cbd3;
+      --card-bg: rgba(46, 21, 35, 0.72);
     }
 
-    body {
-      background-color: var(--sand-bg);
-      background-image:
-        radial-gradient(circle at 15% 15%, rgba(248, 223, 194, 0.45) 0%, transparent 45%),
-        radial-gradient(circle at 85% 65%, rgba(184, 207, 229, 0.25) 0%, transparent 45%),
-        linear-gradient(180deg, #faf3e6 0%, #f5ebd8 50%, #faf3e6 100%);
-      color: #553c20;
-      overflow-x: hidden;
-    }
-
-    /* Palace Courtyard Arch Sky Gradient */
-    .palace-sky {
-      background: linear-gradient(180deg,
-        #b8cfe5 0%,
-        #cfdbdf 28%,
-        #ebe2d5 54%,
-        #f8dfc2 82%,
-        #f5d5ae 100%
-      );
-    }
-
-    /* Ornate Sandstone Card */
-    .palace-card {
-      background: linear-gradient(180deg, rgba(253, 250, 243, 0.96) 0%, rgba(248, 239, 222, 0.94) 100%);
-      border: 1px solid rgba(184, 146, 90, 0.5);
-      box-shadow:
-        0 14px 36px -12px rgba(107, 78, 39, 0.14),
-        inset 0 0 0 4px rgba(253, 250, 243, 0.92),
-        inset 0 0 0 5px rgba(184, 146, 90, 0.3);
-    }
-
-    /* Elegant Bronze-Gold Button */
-    .bronze-btn {
-      background: linear-gradient(135deg, #8c6a38 0%, #6b4e27 100%);
-      border: 1px solid #d8bc8e;
-      color: #fdfaf3;
-      box-shadow: 0 8px 20px rgba(107, 78, 39, 0.22);
-      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
-    }
-    .bronze-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 26px rgba(107, 78, 39, 0.32);
-      filter: brightness(1.06);
-    }
-
-    /* Water Ripple Shimmer on Lotus Pond */
-    .lotus-pond-bg {
-      background: linear-gradient(180deg,
-        #1e3838 0%,
-        #2d4f4f 35%,
-        #3d6b68 68%,
-        #213c3c 100%
-      );
-      position: relative;
-      overflow: hidden;
-    }
-    .lotus-pond-bg::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background-image:
-        repeating-linear-gradient(
-          0deg,
-          rgba(255, 255, 255, 0.04) 0px,
-          rgba(255, 255, 255, 0.04) 2px,
-          transparent 2px,
-          transparent 10px
-        );
-      opacity: 0.6;
-      pointer-events: none;
-    }
-
-    /* Floating Blossom Petals */
-    #petals-container {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 5;
-      overflow: hidden;
-    }
-    .petal {
-      position: absolute;
-      top: -30px;
-      border-radius: 150% 0 150% 0;
-      opacity: 0;
-      animation: petalFall linear infinite;
-    }
-    @keyframes petalFall {
-      0% { transform: translateY(-5vh) translateX(0) rotate(0deg); opacity: 0; }
-      12% { opacity: 0.55; }
-      85% { opacity: 0.4; }
-      100% { transform: translateY(108vh) translateX(var(--sway, 40px)) rotate(320deg); opacity: 0; }
-    }
-
-    /* Gentle Lotus Float */
-    @keyframes gentleFloat {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-3px); }
-    }
-    .float-slow { animation: gentleFloat 4.8s ease-in-out infinite; }
-    .float-slower { animation: gentleFloat 6.2s ease-in-out infinite 1s; }
-
-    /* Scroll Reveal */
-    .reveal {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* Gold hairline divider */
-    .hairline {
-      height: 1px;
-      background: linear-gradient(90deg, transparent 0%, rgba(184, 146, 90, 0.7) 50%, transparent 100%);
-    }
-
-    /* Print friendliness */
-    @media print {
-      #petals-container, .no-print { display: none !important; }
-      body { background: #fff !important; }
-      .reveal { opacity: 1 !important; transform: none !important; }
-    }
-
-    html, body {
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
       scroll-behavior: smooth;
     }
 
-    body.locked {
-      overflow: hidden;
-      max-height: 100vh;
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--cream);
+      overflow-x: hidden;
+      line-height: 1.6;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 80% 70%, rgba(120, 45, 80, 0.25) 0%, transparent 50%),
+        linear-gradient(180deg, #2b1320 0%, #1d0c16 50%, #2b1320 100%);
     }
-  </style>
-</head>
-<body class="locked font-sans antialiased selection:bg-bronze-600 selection:text-sand-50">
 
-  <!-- Subtle Floating Blossom Petals -->
-  <div id="petals-container" aria-hidden="true"></div>
+    /* Decorative Border Frame */
+    .page-frame {
+      position: fixed;
+      inset: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      pointer-events: none;
+      z-index: 999;
+    }
 
-  <main class="relative z-10">
+    .page-frame::before {
+      content: '';
+      position: absolute;
+      inset: 4px;
+      border: 1px solid rgba(212, 175, 55, 0.15);
+    }
 
-    <!-- ==================== HERO SECTION: PALACE ARCH & LOTUS POND ==================== -->
-    <section id="hero" class="relative min-h-screen flex items-center justify-center p-2 sm:p-6">
-      <div class="relative w-full max-w-[560px] mx-auto rounded-[2rem] overflow-hidden shadow-[0_24px_60px_-15px_rgba(78,55,26,0.28)] border border-bronze-400/60 bg-sand-100">
+    /* Common Utilities */
+    .container {
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
-        <!-- Outer Frame Border -->
-        <div class="relative palace-sky pt-12 sm:pt-16 pb-0 px-4 sm:px-8 text-center">
-
-          <!-- Decorative Scalloped Mughal Jharokha Arch Overlay (Top & Sides) -->
-          <svg class="absolute inset-0 w-full h-full pointer-events-none select-none z-10" viewBox="0 0 600 720" fill="none" preserveAspectRatio="none">
-            <defs>
-              <linearGradient id="sandFrame" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#faf3e6" />
-                <stop offset="50%" stop-color="#f2e4cc" />
-                <stop offset="100%" stop-color="#e8d5b6" />
-              </linearGradient>
-              <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#d8bc8e" />
-                <stop offset="50%" stop-color="#b8925a" />
-                <stop offset="100%" stop-color="#8c6a38" />
-              </linearGradient>
-            </defs>
-
-            <!-- Outer Sandstone Arch Mask -->
-            <path d="
-              M0,0 H600 V720 H560 V330
-              C560,290 548,265 526,252
-              C526,220 508,195 480,185
-              C482,155 462,130 434,124
-              C424,96 396,76 364,74
-              C345,48 318,32 300,18
-              C282,32 255,48 236,74
-              C204,76 176,96 166,124
-              C138,130 118,155 120,185
-              C92,195 74,220 74,252
-              C52,265 40,290 40,330
-              V720 H0 Z"
-              fill="url(#sandFrame)" />
-
-            <!-- Inner Antique Gold Border Following the Arch -->
-            <path d="
-              M44,720 V330
-              C44,292 55,268 77,255
-              C77,223 95,198 123,188
-              C121,158 141,134 169,128
-              C179,100 207,80 239,78
-              C258,52 283,37 300,24
-              C317,37 342,52 361,78
-              C393,80 421,100 431,128
-              C459,134 479,158 477,188
-              C505,198 523,223 523,255
-              C545,268 556,292 556,330
-              V720"
-              stroke="url(#goldTrim)" stroke-width="2.2" fill="none" />
-
-            <!-- Outer Rectangular Gold Frame -->
-            <rect x="14" y="14" width="572" height="692" rx="8" stroke="#b8925a" stroke-width="1.2" opacity="0.6" />
-
-            <!-- Upper Left Floral Vine Corner Accent -->
-            <g opacity="0.88" stroke="#b8925a" stroke-width="1" fill="#fdfaf3">
-              <path d="M40,52 C70,48 95,70 112,98" stroke="#b8925a" fill="none" />
-              <path d="M68,46 C85,35 112,42 128,58" stroke="#b8925a" fill="none" />
-              <path d="M36,88 C55,95 68,112 72,135" stroke="#b8925a" fill="none" />
-              <circle cx="58" cy="54" r="6" />
-              <circle cx="58" cy="54" r="2" fill="#d8bc8e" />
-              <circle cx="92" cy="48" r="5" />
-              <circle cx="92" cy="48" r="1.8" fill="#d8bc8e" />
-              <circle cx="114" cy="72" r="5.5" />
-              <circle cx="114" cy="72" r="1.8" fill="#d8bc8e" />
-              <circle cx="52" cy="96" r="5" />
-              <circle cx="52" cy="96" r="1.8" fill="#d8bc8e" />
-              <circle cx="76" cy="78" r="7" />
-              <circle cx="76" cy="78" r="2.2" fill="#c7a56e" />
-            </g>
-
-            <!-- Upper Right Floral Vine Corner Accent (Mirrored) -->
-            <g transform="translate(600, 0) scale(-1, 1)" opacity="0.88" stroke="#b8925a" stroke-width="1" fill="#fdfaf3">
-              <path d="M40,52 C70,48 95,70 112,98" stroke="#b8925a" fill="none" />
-              <path d="M68,46 C85,35 112,42 128,58" stroke="#b8925a" fill="none" />
-              <path d="M36,88 C55,95 68,112 72,135" stroke="#b8925a" fill="none" />
-              <circle cx="58" cy="54" r="6" />
-              <circle cx="58" cy="54" r="2" fill="#d8bc8e" />
-              <circle cx="92" cy="48" r="5" />
-              <circle cx="92" cy="48" r="1.8" fill="#d8bc8e" />
-              <circle cx="114" cy="72" r="5.5" />
-              <circle cx="114" cy="72" r="1.8" fill="#d8bc8e" />
-              <circle cx="52" cy="96" r="5" />
-              <circle cx="52" cy="96" r="1.8" fill="#d8bc8e" />
-              <circle cx="76" cy="78" r="7" />
-              <circle cx="76" cy="78" r="2.2" fill="#c7a56e" />
-            </g>
-
-            <!-- Side Pillar Fluting -->
-            <line x1="28" y1="330" x2="28" y2="1600" stroke="#c7a56e" stroke-width="1" opacity="0.55" />
-            <line x1="572" y1="330" x2="572" y2="1600" stroke="#c7a56e" stroke-width="1" opacity="0.55" />
-          </svg>
-
-          <!-- Hero Typography Inside the Palace Arch -->
-          <div class="relative z-20 pt-24 sm:pt-28 pb-6 max-w-sm mx-auto">
-            <p class="font-display text-[11px] sm:text-xs tracking-[0.28em] text-bronze-700 uppercase font-semibold">
-              You're Invited To
-            </p>
-            <p class="font-display text-[11px] sm:text-xs tracking-[0.26em] text-bronze-700 uppercase font-semibold mt-1">
+    section {
+      padding: 80px
